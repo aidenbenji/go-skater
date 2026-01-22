@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skateboarder Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Go Skater</h1>
+        <p>A simple JavaScript game by Aiden Benjamin</p>
+        
+        <div class="score">
+            Score: <span id="score">0</span> | 
+            High Score: <span id="highScore">0</span> | 
+            Speed: <span id="speed">3.0</span>
+        </div>
+        
+        <div class="game-container">
+            <canvas id="gameCanvas" width="800" height="300"></canvas>
+            
+            <div class="game-over" id="gameOverScreen">
+                <h2>Game Over!</h2>
+                <p>Your score: <span id="finalScore">0</span></p>
+                <button id="restartBtn">Play Again</button>
+            </div>
+            
+            <div class="start-screen" id="startScreen">
+                <h2>Skateboarder Game</h2>
+                <p>Press SPACE to start</p>
+                <button id="startBtn">Start Game</button>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <p><strong>Controls:</strong></p>
+            <p>
+                <span class="key">SPACE</span> or <span class="key">UP ARROW</span> = Jump
+            </p>
+        </div>
+        
+        <div class="instructions">
+            <h3>How to Play</h3>
+            <p>Press SPACE or UP ARROW to jump over obstacles.</p>
+            <p>Game gets faster every 5 points you earn.</p>
+            <p>Try to get the highest score!</p>
+        </div>
+        
+        <div class="portfolio">
+            <h3>About This Project</h3>
+            <p>This is my first JavaScript game! I built it using vanilla JavaScript, HTML5 Canvas, and CSS.</p>
+            <p>I learned about game loops, collision detection, and DOM manipulation while making this.</p>
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
